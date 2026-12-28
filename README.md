@@ -2,7 +2,7 @@
 
 [![The hand points at a button as the pointer approaches](assets/demo.gif)](https://davidwealthreader.github.io/terminator-hand-cursor/)
 
-**[▶ Live demo](https://davidwealthreader.github.io/terminator-hand-cursor/)** · `npm i terminator-hand-cursor`
+**[▶ Live demo](https://davidwealthreader.github.io/terminator-hand-cursor/)**
 
 A metal hand that rises behind your page and points at buttons and links as the pointer approaches them. No dependencies, one script and one image.
 
@@ -15,15 +15,6 @@ A metal hand that rises behind your page and points at buttons and links as the 
 - It is hidden on touch screens, with `prefers-reduced-motion: reduce`, in forced-colors mode, and while scrolling or typing. It never intercepts clicks (`pointer-events: none`) and is `aria-hidden`.
 
 ## Usage
-
-From a CDN, once published to npm:
-
-```html
-<script src="https://cdn.jsdelivr.net/npm/terminator-hand-cursor/src/terminator-hand-cursor.js"
-        data-src="https://cdn.jsdelivr.net/npm/terminator-hand-cursor/assets/terminator-hand.webp" defer></script>
-```
-
-Or self-hosted:
 
 Copy `src/terminator-hand-cursor.js` and `assets/terminator-hand.webp` to your site and add:
 
@@ -44,7 +35,7 @@ The `data-src` attribute starts the cursor automatically. To configure it, omit 
 </script>
 ```
 
-The script also works as a CommonJS module: `require('terminator-hand-cursor').init({...})`.
+The script also works as a CommonJS module: `require('./terminator-hand-cursor.js').init({...})`.
 
 ## Options
 
