@@ -1,0 +1,12 @@
+{
+  "name": "terminator-hand-cursor",
+  "version": "1.0.0",
+  "description": "A metal hand that points at clickable elements as the pointer approaches them.",
+  "main": "src/terminator-hand-cursor.js",
+  "files": ["src", "assets"],
+  "keywords": ["cursor", "pointer", "hand", "animation", "hover", "sprite"],
+  "author": "David Lozano Lucas",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/davidwealthreader/terminator-hand-cursor.git" },
+  "homepage": "https://davidwealthreader.github.io/terminator-hand-cursor/"
+}

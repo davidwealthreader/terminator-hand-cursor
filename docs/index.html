@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terminator Hand Cursor — demo</title>
+<style>
+  body { margin: 0; font: 18px/1.5 system-ui, sans-serif; background: #f7f6f2; color: #24292f; }
+  main { max-width: 46rem; margin: 0 auto; padding: 4rem 1.5rem; }
+  h1 { font-size: 2.6rem; line-height: 1.1; margin: 0 0 1rem; }
+  .row { display: flex; flex-wrap: wrap; gap: 1rem; margin: 2.5rem 0; }
+  button, .btn { font: inherit; padding: .7rem 1.2rem; border-radius: .4rem; border: 0; background: #2f5866; color: #fff; text-decoration: none; cursor: pointer; }
+  .space { height: 14rem; }
+  a { color: #2f5866; }
+  code { background: #ebe8df; padding: .1rem .35rem; border-radius: .25rem; }
+  footer { font-size: .9rem; color: #57606a; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Terminator Hand Cursor</h1>
+  <p>Move your mouse towards any button or link. A metal hand rises behind the page and points at it with its index finger. It works with a mouse or trackpad; touch screens and reduced-motion settings disable it.</p>
+  <div class="row">
+    <button type="button">A button</button>
+    <a class="btn" href="https://github.com/davidwealthreader/terminator-hand-cursor">View on GitHub</a>
+  </div>
+  <div class="space"></div>
+  <p>Plain text has no effect. Links inside text do: <a href="https://github.com/davidwealthreader/terminator-hand-cursor#usage">read the usage guide</a>.</p>
+  <div class="space"></div>
+  <label for="name">Form fields count too:</label>
+  <input id="name" placeholder="Type here">
+  <footer><p>By David Lozano Lucas · MIT License · <code>&lt;script src="terminator-hand-cursor.js" data-src="terminator-hand.webp" defer&gt;&lt;/script&gt;</code></p></footer>
+</main>
+<script src="terminator-hand-cursor.js" data-src="terminator-hand.webp" defer></script>
+</body>
+</html>
